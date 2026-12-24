@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 24 Dec 2026 23:00:53 +0000
+Description: Orla para Linux
+Label: Orla
+Origin: Orla
+Suite: stable
+MD5Sum:
+ 58dfb13bb6b09030df08a78ae653556b             4359 main/binary-amd64/Packages
+ 3a8de0a7b6147d3977381be6bbdaf42f             1380 main/binary-amd64/Packages.gz
+SHA1:
+ 0edf704508d730d304a7294365fefd78385d7ac6             4359 main/binary-amd64/Packages
+ db1dd269efc7ec45505fd520d305b3d7079a539a             1380 main/binary-amd64/Packages.gz
+SHA256:
+ 128bb19fac87adbd7474e422463afcea2134ab0f4089db1eb8e2c439b95d8e84             4359 main/binary-amd64/Packages
+ cd4ab129fe5398be49c6d7caa9da684e9eb4a6e61e4abd25db9cb18b4aa539f9             1380 main/binary-amd64/Packages.gz
+SHA512:
+ c8b08979ebb8557e2a69d87e25e801921cbffbf55f996fb9d50ee5e997360e40db47e2952669b8115ce0c3868618a3b7c610d084573c2be25528565e4bd3e846             4359 main/binary-amd64/Packages
+ 755bdfd1827e2c2e12038761d8f989a746d8696c4a3870ae55a6ff4bc513aa71fa3dcf991ba971a7ff4780731bf30c363d6e93e2b0dc6308811047d5b5bc753c             1380 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQRh6zQvYyEjYW+jpGjk+W9z/sjwoAUCay2kJQAKCRDk+W9z/sjw
+oBNuAQCHq1uPiRrEO3Jx3QlbikfbAhYJYavnp5jBVExFRtpzHQEA6M8oDMagQhly
+EPCIKx88cYTeeZ/1acLJaK4YI1IroAw=
+=h5YP
+-----END PGP SIGNATURE-----

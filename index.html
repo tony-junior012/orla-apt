@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orla para Linux</title>
+<meta name="description" content="Instale o Orla no Ubuntu e no Linux Mint pelo APT.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f6f8; --card: #ffffff; --text: #1d1d1f; --dim: #6e6e73; --line: #e3e3e8;
+    --code: #16161a; --code-text: #f2f2f5; --accent: #3584e4; --warn: #9a6700;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111114; --card: #1c1c21; --text: #f2f2f5; --dim: #a1a1aa; --line: #2c2c33;
+            --code: #0a0a0c; --accent: #78aeed; --warn: #e5b454; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.55 system-ui, -apple-system, "Cantarell", "Ubuntu", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 22px 72px; }
+  header { text-align: center; margin-bottom: 40px; }
+  header img { width: 96px; height: 96px; }
+  h1 { font-size: 2.2rem; margin: 12px 0 4px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.25rem; margin: 0 0 10px; }
+  .lead { color: var(--dim); margin: 0; font-size: 1.08rem; }
+  .badge { display: inline-block; margin-top: 14px; padding: 3px 12px; border-radius: 999px;
+           border: 1px solid var(--line); color: var(--dim); font-size: 0.85rem; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+            padding: 22px 24px; margin: 18px 0; }
+  ol { margin: 0; padding-left: 1.3em; }
+  ol > li { margin: 0 0 16px; }
+  ol > li:last-child { margin-bottom: 0; }
+  p { margin: 0 0 10px; }
+  p:last-child { margin-bottom: 0; }
+  .dim { color: var(--dim); font-size: 0.92rem; }
+  .warn { color: var(--warn); }
+  .cmd { position: relative; margin: 8px 0 0; }
+  pre { margin: 0; background: var(--code); color: var(--code-text); border-radius: 10px;
+        padding: 14px 16px; padding-right: 84px; white-space: pre-wrap; overflow-wrap: anywhere;
+        font: 0.88rem/1.6 ui-monospace, "Ubuntu Mono", "DejaVu Sans Mono", monospace; }
+  button.copy { position: absolute; top: 8px; right: 8px; border: 0; border-radius: 7px; cursor: pointer;
+                background: #ffffff22; color: var(--code-text); font: inherit; font-size: 0.8rem; padding: 4px 10px; }
+  button.copy:hover { background: #ffffff38; }
+  code.inline { font-family: ui-monospace, "Ubuntu Mono", monospace; font-size: 0.92em;
+                background: var(--line); padding: 1px 6px; border-radius: 5px; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; }
+  td { padding: 6px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child { width: 42%; color: var(--dim); padding-right: 12px; }
+  footer { text-align: center; color: var(--dim); font-size: 0.85rem; margin-top: 36px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icone.png" alt="" width="96" height="96" onerror="this.remove()">
+    <h1>Orla para Linux</h1>
+    <p class="lead">O topo da tela vira uma ilha viva: música, timers, bateria, volume, Claude Code e avisos.</p>
+    <span class="badge">Beta · versão 0.0.13</span>
+  </header>
+
+  <section>
+    <h2>Instalar</h2>
+    <p class="dim">No Terminal, um passo de cada vez. O repositório é assinado: o APT confere cada atualização com a chave do Orla.</p>
+    <ol>
+      <li>Baixe a chave do repositório:
+        <div class="cmd"><pre data-ci="instalar"><code>sudo install -d -m 0755 /etc/apt/keyrings
+sudo wget -qO /etc/apt/keyrings/orla.gpg https://tony-junior012.github.io/orla-apt/orla.gpg</code></pre></div>
+      </li>
+      <li>Adicione o repositório:
+        <div class="cmd"><pre data-ci="instalar"><code>echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/orla.gpg] https://tony-junior012.github.io/orla-apt stable main" | sudo tee /etc/apt/sources.list.d/orla.list &gt; /dev/null</code></pre></div>
+      </li>
+      <li>Instale:
+        <div class="cmd"><pre data-ci="instalar"><code>sudo apt update
+sudo apt install orla</code></pre></div>
+      </li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Depois de instalar</h2>
+    <p>Abra o <strong>Orla</strong> no menu de aplicativos. Na primeira vez ele ativa a ilha, liga “Abrir ao iniciar sessão” e mostra a apresentação.</p>
+    <p><strong>GNOME (Ubuntu):</strong> saia da sessão e entre de novo uma vez. O GNOME só carrega extensões novas ao entrar.</p>
+    <p><strong>Cinnamon (Linux Mint):</strong> a ilha e o ícone no painel aparecem na hora.</p>
+    <p class="dim">As atualizações chegam pelo Atualizador de programas ou com <code class="inline">sudo apt update &amp;&amp; sudo apt install --only-upgrade orla</code>.</p>
+  </section>
+
+  <section>
+    <h2>Requisitos</h2>
+    <table>
+      <tr><td>Testado em</td><td>Ubuntu 24.04 LTS (GNOME 46) e Linux Mint 22 (Cinnamon)</td></tr>
+      <tr><td>GNOME</td><td>45 ou mais novo (Ubuntu 24.04 em diante)</td></tr>
+      <tr><td>Processador</td><td>x86-64 (amd64)</td></tr>
+      <tr><td>Ainda não</td><td>Ubuntu 22.04 (GNOME 42), Mint MATE e Xfce, KDE, Fedora</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Sem o APT</h2>
+    <p>Baixe o <a href="pool/main/o/orla/orla_0.0.13_amd64.deb">pacote para amd64 (.deb, 15 MB)</a> e instale pela pasta onde ele foi salvo.
+      As atualizações automáticas só vêm pelo repositório.</p>
+    <div class="cmd"><pre><code>sudo apt install ./orla_0.0.13_amd64.deb</code></pre></div>
+  </section>
+
+  <section>
+    <h2>Remover</h2>
+    <div class="cmd"><pre data-ci="remover"><code>sudo apt remove orla
+sudo rm /etc/apt/sources.list.d/orla.list /etc/apt/keyrings/orla.gpg</code></pre></div>
+    <p class="dim" style="margin-top:10px">Suas preferências ficam em <code class="inline">~/.config/orla</code>; apague a pasta se não for voltar.</p>
+  </section>
+
+  <section>
+    <h2>Privacidade</h2>
+    <p>O Orla não tem conta, analytics nem telemetria. Música, IA e avisos ficam só na memória do seu computador. Este site só entrega os arquivos.</p>
+    <p class="dim">Impressão digital da chave: <code class="inline">61EB 342F 6321 2361 6FA3 A468 E4F9 6F73 FEC8 F0A0</code></p>
+  </section>
+
+  <footer>© 2026 Tony Júnior — Tony Jr Technology Company &amp; Studios. Todos os direitos reservados.</footer>
+</main>
+<script>
+  for (const pre of document.querySelectorAll('pre')) {
+    const button = document.createElement('button');
+    button.className = 'copy';
+    button.type = 'button';
+    button.textContent = 'Copiar';
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(pre.innerText.trim());
+        button.textContent = 'Copiado';
+      } catch (e) {
+        button.textContent = 'Selecione e copie';
+      }
+      setTimeout(() => { button.textContent = 'Copiar'; }, 1600);
+    });
+    pre.parentElement.appendChild(button);
+  }
+</script>
+</body>
+</html>

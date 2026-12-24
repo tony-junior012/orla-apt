@@ -1,0 +1,72 @@
+Package: orla
+Architecture: amd64
+Version: 0.0.11
+Priority: optional
+Section: utils
+Maintainer: Tony Júnior <tj.yokota@gmail.com>
+Installed-Size: 60080
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, libglib2.0-0t64 | libglib2.0-0 (>= 2.72), libglib2.0-bin, libpulse0, libpulse-mainloop-glib0, libsqlite3-0, gjs (>= 1.72), gir1.2-gtk-4.0, gir1.2-adw-1, wget
+Recommends: gnome-shell (>= 45) | cinnamon (>= 5.4), gir1.2-ecal-2.0, gir1.2-edataserver-1.2, python3-nautilus | cinnamon, gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Filename: pool/main/o/orla/orla_0.0.11_amd64.deb
+Size: 15478516
+MD5sum: 6b1b4a8a56e654439293f6c52d5a7589
+SHA1: c63ab94244956e91e2e0bd32fe5a3021cd7600b0
+SHA256: 9f13e6ce1b2713f5b423b0edd50f018459dfa4218ef86473c8741758c0b44221
+SHA512: f1f78eb9b6522b11083219183b4d7f699f47fe60c23e539d1c324aadcfeb7af7711fa9a811cb002373bb3109db069b4a86dff903a9c07b91e3af7b373e1f700b
+Homepage: https://github.com/tony-junior012/orla
+Description: ilha dinâmica no topo da tela (GNOME e Cinnamon)
+ O topo da tela vira uma ilha viva: música (MPRIS), timers, bateria, volume,
+ atividades de IA (Claude Code, Codex, OpenCode, Qwen Code…) e avisos aparecem ali, sem atrapalhar.
+ .
+ O pacote traz o orla-core (o núcleo), a extensão do GNOME Shell, a extensão e o
+ applet do Cinnamon, as Configurações (GTK 4 + libadwaita) e o notchflow-hook.
+ Ao abrir o Orla pela primeira vez, a extensão é ativada sozinha.
+
+Package: orla
+Architecture: amd64
+Version: 0.0.12
+Priority: optional
+Section: utils
+Maintainer: Tony Júnior <tj.yokota@gmail.com>
+Installed-Size: 60348
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, libglib2.0-0t64 | libglib2.0-0 (>= 2.72), libglib2.0-bin, libpulse0, libpulse-mainloop-glib0, libsqlite3-0, gjs (>= 1.72), gir1.2-gtk-4.0, gir1.2-adw-1, wget, openssl
+Recommends: gnome-shell (>= 45) | cinnamon (>= 5.4), gir1.2-ecal-2.0, gir1.2-edataserver-1.2, python3-nautilus | cinnamon, gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Filename: pool/main/o/orla/orla_0.0.12_amd64.deb
+Size: 15559060
+MD5sum: 408df3c2d4447ec02c1c27c70a30d70a
+SHA1: aab8261bcb2d8b0444a53ec0dceb84203882d57b
+SHA256: 4e08bbeadf2a2b19eb50b0f16292a6ec481deadeed8768d1f5137634f41a40fe
+SHA512: 7795f6e9bd204465227e044eb1e82a81661f052b1a4c2c1d61028a10e24474d49d0b0e3be1ad5d78a46f1ae76ab43e5cde05a6049d45ea881a6d088a87190f15
+Homepage: https://github.com/tony-junior012/orla
+Description: ilha dinâmica no topo da tela (GNOME e Cinnamon)
+ O topo da tela vira uma ilha viva: música (MPRIS), timers, bateria, volume,
+ atividades de IA (Claude Code, Codex, OpenCode, Qwen Code…) e avisos aparecem ali, sem atrapalhar.
+ .
+ O pacote traz o orla-core (o núcleo), a extensão do GNOME Shell, a extensão e o
+ applet do Cinnamon, as Configurações (GTK 4 + libadwaita) e o notchflow-hook.
+ Ao abrir o Orla pela primeira vez, a extensão é ativada sozinha.
+
+Package: orla
+Architecture: amd64
+Version: 0.0.13
+Priority: optional
+Section: utils
+Maintainer: Tony Júnior <tj.yokota@gmail.com>
+Installed-Size: 60392
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, libglib2.0-0t64 | libglib2.0-0 (>= 2.72), libglib2.0-bin, libpulse0, libpulse-mainloop-glib0, libsqlite3-0, gjs (>= 1.72), gir1.2-gtk-4.0, gir1.2-adw-1, wget, openssl
+Recommends: gnome-shell (>= 45) | cinnamon (>= 5.4), gir1.2-ecal-2.0, gir1.2-edataserver-1.2, python3-nautilus | cinnamon, gstreamer1.0-tools, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Filename: pool/main/o/orla/orla_0.0.13_amd64.deb
+Size: 15575868
+MD5sum: 54625d439e9b1b1e0fb33e3348a22724
+SHA1: 8ed811f66bdd5bf93b0ab8fdd4a546b00f0f1764
+SHA256: b5d26e18e3eaf2bb29a8cc72de1b1f0d73b88adc548da2e40c306a064b7d6f42
+SHA512: 8f998868bd8b61a3f5bc19ea2facb3f32aaca94b374b92fcd0d44018ce2ed62d5c8f5e0e464e8314e2900b8e0ac4ac7024b551b09da10dcabb3df1b4e224c79c
+Homepage: https://github.com/tony-junior012/orla
+Description: ilha dinâmica no topo da tela (GNOME e Cinnamon)
+ O topo da tela vira uma ilha viva: música (MPRIS), timers, bateria, volume,
+ atividades de IA (Claude Code, Codex, OpenCode, Qwen Code…) e avisos aparecem ali, sem atrapalhar.
+ .
+ O pacote traz o orla-core (o núcleo), a extensão do GNOME Shell, a extensão e o
+ applet do Cinnamon, as Configurações (GTK 4 + libadwaita) e o notchflow-hook.
+ Ao abrir o Orla pela primeira vez, a extensão é ativada sozinha.
+
